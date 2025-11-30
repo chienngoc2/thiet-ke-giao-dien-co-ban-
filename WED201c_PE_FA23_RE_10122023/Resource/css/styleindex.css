@@ -1,0 +1,180 @@
+.header{
+ display: flex;
+ justify-content: space-between;
+ 
+}
+
+
+.text-header{
+    color:aqua;
+    width: 33.33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+   
+       }
+.logo{
+   
+    width: 33.33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.search{
+    width: 33.33%;
+    display: flex;
+    
+    align-items: center;
+    box-sizing: border-box;
+}
+.has-search{
+    width: 100%;
+}
+.menu{
+    margin-left: -15px;
+    margin-right: -15px;
+}
+.menu ul{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+/*séc1*/
+.col-md-4 img{
+    width: 100%;
+    height: 500px;
+
+}
+.blue-text h2{
+color: aqua;
+text-align: center;
+margin-top: 0;
+margin-bottom: 20px;
+}
+.sec1-mid p{
+    font-size: 20px;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.sec1-right label{
+    font-size: 20px;
+
+    
+}
+.sec1-right input{
+    width: 90%;
+    padding: 20px;
+}
+.sec1-right button{
+    color: white;
+    background-color: rgb(246, 172, 34);
+    padding: 10px 16px;
+}
+/* sec2*/
+/* .sec2{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.sec2  img{
+    width: 100%;
+    height: 300px;
+
+} */
+/* sec3 */
+.sec3  img{
+    width: 100%;
+    height: 300px;
+
+}
+.green h2{
+    color: rgba(29, 255, 13, 0.83);
+    
+    margin-top: 0;
+    margin-bottom: 20px;
+    }
+.sec3 p{
+    font-size: 20px;
+    text-align: justify;
+}
+.price {
+    margin-top: 40px;
+    text-align: center;
+    
+    
+}
+.price h4{
+    color: orange;
+    font-size: 20px;
+}
+.price p{
+    background-color: aqua;
+    color: white;
+    width: 40%;
+    text-align: center;
+    font-size: 15px;
+    margin: 0 auto;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+}
+/* footer */
+.footer{
+    background-color: #0EC0C3;
+    padding: 10px;
+    margin-left: -15px;
+    margin-right: -15px;
+}
+.footer p, h5{
+    text-align: center;
+    color: white;
+}
+/* mobie */
+@media screen and (max-width: 768px) {
+    .header{
+        flex-direction: column;
+        align-items: center;
+        margin: 0 auto;
+    }
+    .text-header,.logo,.search{
+        width: 100%;
+    }
+    .text-header{
+        color:aqua;
+        font-size:1;
+       
+           }
+    /* .search{
+        margin: 10px;
+    } */
+     .blue-text h2{
+        margin-top: 15px;
+     }
+     .sec1-right input{
+        width: 100%;
+    }
+    .sec2{
+        margin-top: 30px;
+    }
+    .sec2 div{
+        margin-left: -5px;
+        margin-right: -5px;
+        margin-bottom: 10px;
+    }
+    .sec3 h2{
+        margin-top: 10px;
+    }
+  
+    .price h4{
+        margin-top: 30px;
+        color: orange;
+        font-size: 15px;
+    }
+    .sec3 p{
+        font-size: 15px;
+        text-align: justify;
+    }
+}

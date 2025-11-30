@@ -1,0 +1,163 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+.text-header{
+    width: 33.3%;
+    text-align: center;
+    color: #ec1818;
+    align-self: flex-end;
+    font-style: italic;
+}
+.logo{
+    width: 33.3%;
+    text-align: center;
+    padding: 10px ;
+   
+}
+.logo img{
+    width: 150px;
+    height: 100px;
+}
+.search{ 
+    width: 33.3%;
+    align-self: flex-end;
+}
+/* nav */
+.menu ul{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+.menu{
+    margin-left: -15px;
+    margin-right: -15px;
+}
+/* sec1 */
+.blue-text {
+    color: rgb(22, 227, 242);
+    text-align: center;}
+.sec1-left img{
+    width: 100%;
+    height: 400px;
+
+}
+.sec1-mid img{
+    width: 75%;
+    height: 160px;
+    padding: 10px;
+    margin-left: 60px;
+}
+.sec1-right img{
+    width: 50%;
+    height: 150px;
+    padding: 10px;
+}
+/* sec2 */
+.sec2-left img{
+    width: 50%;
+    margin-left: 80px;
+}
+.sec2-mid img{
+    width: 60%;
+}
+.sec2-right img{
+    width: 50%;
+    margin-left: 10px;
+}
+
+.o-text h3{
+    color: orange;
+    
+    margin-left: 90px;
+}
+.o-text p{
+    margin-left: 90px;
+}
+.o1-text h3{
+    color: orange;
+    margin-top: -0.05px;
+    margin-right: 40px;
+}
+.o2-text h3{
+    color: orange;
+    
+    margin-right: 40px;
+}
+/* sec3 */
+.blue-text1 h1{
+    color: rgb(22, 227, 242);
+    
+    font-size: 35px;
+    
+}
+
+.sec3 img {
+    width: 90%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.order-form label{
+    font-size: 20px;
+}
+.order-form input{
+    width: 100%;
+}
+/* footer */
+.footer{
+    background-color: #0EC0C3;
+    padding: 10px;
+    margin-left: -15px;
+    margin-right: -15px;
+}
+.footer p, h5{
+    text-align: center;
+    color: white;
+}
+
+/* mobie */
+@media screen and (max-width: 768px) {
+    .header{
+        flex-direction: column;
+        align-items: center;
+        margin: 0 auto;
+    }
+    .menu ul{
+        display:block;
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+    .text-header,.logo,.search{
+        width: 100%;
+    }
+    .sec1 img{
+        width: 300px;
+        height: 300px;
+        margin: 0 auto;
+    }
+    
+    .sec2-right img{
+        width: 100%;
+        height: 300px;
+        margin-left: -20%;
+    }
+    .sec2-left img{
+        width: 90%;
+        height: 300px;
+        margin: 0 auto;
+    }
+    .sec2-mid img{
+        width: 100%;
+        height: 300px;
+        margin: 0 auto;
+        text-align: center;
+    }
+    .sec2-right,.sec2-mid h3,p{
+        margin-left: 200px;
+    }
+    .sec2-right h3,p{
+        margin-left: 40px;
+    }
+}

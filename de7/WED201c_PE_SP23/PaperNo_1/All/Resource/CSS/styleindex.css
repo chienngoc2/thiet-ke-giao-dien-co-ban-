@@ -1,0 +1,154 @@
+/* header */
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  ul {
+    list-style: none;
+  }
+  
+  a {
+    text-decoration: none;
+  }
+  
+  img {
+    width: 100%;
+  }
+
+
+.header{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 10px;
+    align-items: center;
+}
+
+.logo{
+    width: 33.3%;
+    text-align: left;
+    padding-left: 20px;
+}
+.logo img{
+    width: 100px;
+}
+.menu{
+    width: 33.3%;
+    text-align: center;
+    
+}
+.menu ul{
+    display: flex;
+    gap:40px;
+
+}
+.menu a{
+    color: rgb(23, 86, 223);
+    font-size: 25px;
+}
+.search{ 
+    width: 33.3%;
+    text-align: right;
+    padding-right: 20px;
+}
+.search button{
+    color:white;
+    background-color: black;
+
+}
+/* banner */
+.banner{
+    display: flex;
+    margin: 10px 20px;
+    
+}
+.banner img{
+    width: 50%;
+}
+.blueText h1{
+    color: #0EC0C3;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.textdoc p{
+    color:orange;
+    font-size: 30px;
+ text-align: justify;
+}
+.footer{
+    background-color: #099799;
+    display: flex;
+    gap:0px 300px;
+    flex-wrap: wrap;
+    margin: -10px -10px;
+    color: aliceblue;
+    justify-content: center;
+    font-size: larger;
+
+}
+.footer h5{
+    width: 100%;
+    text-align: center;
+}
+.fav-form{
+    margin: 0 auto;
+    width: max-content;
+}
+.fav-begin{
+    background-color: #0EC0C3;
+    padding: 5px 50px;
+    color: white;
+}
+.fav-info{
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    
+}
+.fav-info label{
+    width: 130px;
+    
+}
+.fav-info select{
+    padding: 10px 15px;
+    width: 180px;
+    margin-top: 10px;
+}
+.fav-info input{
+    
+    width: 200px;
+    padding: 10px 10px;
+}
+.fav-body div{
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+}
+.fav-body {
+    background-color: rgb(226, 226, 226);
+}
+.submit{
+    text-align: center;
+    margin: 10px 0px;
+}
+.submit button{
+    padding: 10px 30px;
+    color: white;
+    background-color: orange;
+    border: none;
+    border-radius: 5px;
+}
+.total{
+    text-align: center;
+    background-color: rgb(19, 173, 19);
+    color: white;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+#price {
+    color:rgb(241, 105, 1);
+    margin-left: auto;
+    font-size: 20px;
+    padding-right: 5px;
+}
